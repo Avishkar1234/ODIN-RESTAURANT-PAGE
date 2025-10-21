@@ -1,0 +1,26 @@
+{
+  "name": "odin-restaurant-page",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Avishkar1234/ODIN-RESTAURANT-PAGE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Avishkar1234/ODIN-RESTAURANT-PAGE/issues"
+  },
+  "homepage": "https://github.com/Avishkar1234/ODIN-RESTAURANT-PAGE#readme",
+  "description": "",
+  "devDependencies": {
+    "html-webpack-plugin": "^5.6.4",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  }
+}
