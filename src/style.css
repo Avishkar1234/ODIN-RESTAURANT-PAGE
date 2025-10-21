@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Great+Vibes&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    background-color: #1C1C1C; /* Deep blackish background */
+    font-family: 'Roboto', sans-serif;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Wrapper for each section */
+.home-wrapper, .menu-wrapper, .about-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 900px;
+    margin: 20px 0;
+    gap: 20px;
+}
+
+/* Section containers */
+.home-heading, .home-description, .home-hours, .home-address {
+    background-color: #C0392B; /* Bright raw-meat red */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+    width: 100%;
+}
+
+/* Headings */
+h1, h2 {
+    font-family: 'Cormorant Garamond', serif;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* Lists */
+ul {
+    list-style: none;
+    text-align: left;
+    padding-left: 20px;
+}
+
+li {
+    margin: 5px 0;
+}
+
+/* Buttons in nav */
+nav button {
+    background-color: #C0392B; /* same bright red */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+nav button:hover {
+    background-color: #E74C3C; /* slightly brighter on hover */
+    transform: scale(1.05);
+}
+
+/* Make divs responsive */
+@media (max-width: 600px) {
+    .home-heading, .home-description, .home-hours, .home-address {
+        padding: 15px;
+    }
+}
