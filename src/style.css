@@ -1,15 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Great+Vibes&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Edu+NSW+ACT+Hand+Pre:wght@400..700&family=Great+Vibes&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-/* General reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body styling */
 body {
-    background-color: #1C1C1C; /* Deep blackish background */
+    background-color: #1C1C1C;
     font-family: 'Roboto', sans-serif;
     color: #fff;
     display: flex;
@@ -20,7 +19,6 @@ body {
     padding: 20px;
 }
 
-/* Wrapper for each section */
 .home-wrapper, .menu-wrapper, .about-wrapper {
     display: flex;
     flex-direction: column;
@@ -28,32 +26,29 @@ body {
     width: 90%;
     max-width: 900px;
     margin: 20px 0;
-    gap: 20px;
+    gap: 10px;
 }
 
-/* Section containers */
 .home-heading, .home-description, .home-hours, .home-address {
-    background-color: #C0392B; /* Bright raw-meat red */
+    background-color: #C0392B;
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
     width: 100%;
 }
 
-/* Headings */
 h1, h2 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Edu NSW ACT Cursive', cursive;
+    font-weight: 700;
     margin-bottom: 10px;
 }
 
-/* Paragraphs */
 p {
     font-size: 1rem;
     line-height: 1.6;
     text-align: left;
 }
 
-/* Lists */
 ul {
     list-style: none;
     text-align: left;
@@ -64,9 +59,8 @@ li {
     margin: 5px 0;
 }
 
-/* Buttons in nav */
 nav button {
-    background-color: #C0392B; /* same bright red */
+    background-color: #C0392B;
     color: #fff;
     border: none;
     padding: 10px 20px;
@@ -78,13 +72,109 @@ nav button {
 }
 
 nav button:hover {
-    background-color: #E74C3C; /* slightly brighter on hover */
+    background-color: #E74C3C;
     transform: scale(1.05);
 }
 
-/* Make divs responsive */
-@media (max-width: 600px) {
-    .home-heading, .home-description, .home-hours, .home-address {
-        padding: 15px;
+.american, .korean, .japan, .india, .brazil {
+    display: flex;
+    max-width: 1200px;
+    width: 90vw;
+    padding: 0;
+    margin-bottom: 30px;
+    gap: 20px;
+    height: 250px;
+    box-sizing: border-box;
+}
+
+.american .description,
+.korean .description,
+.japan .description,
+.india .description,
+.brazil .description,
+.american .price,
+.korean .price,
+.japan .price,
+.india .price,
+.brazil .price,
+.ImgDiv {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    border: 2px solid #000;
+    padding: 20px;
+    box-sizing: border-box;
+    height: 100%;
+}
+
+.american .description, .korean .description, .japan .description, .india .description, .brazil .description {
+    background-color: #C0392B;
+    color: #fff;
+    text-align: center;
+}
+
+.american .price, .korean .price, .japan .price, .india .price, .brazil .price {
+    background-color: rgb(255, 72, 0);
+    color: #000;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.price:hover{
+    background-color: #ff2600de;
+}
+
+.ImgDiv {
+    padding: 0 !important;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.ImgDiv img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+#about-section,
+#contact-section {
+    background-color: #C0392B;
+    height: 40vh;
+    width: 80vw;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+a {
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-family: cursive;
+    color: #0e086b;
+}
+
+a:hover {
+    color: rgb(255, 96, 5);
+}
+
+@media (max-width: 768px) {
+    .american, .korean, .japan, .india, .brazil {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .description, .price, .ImgDiv {
+        width: 100%;
+        margin-bottom: 10px;
+        height: auto;
+    }
+
+    .ImgDiv img {
+        width: 90%;
+        height: auto;
     }
 }

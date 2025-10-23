@@ -9,15 +9,27 @@ module.exports = {
         path: path.resolve(__dirname, "dist"),
         clean: true,
     },
-    plugins: [
-        new HtmlWebpackPlugin({
-            template: "./src/index.html",
-        }),
-    ],
     devServer: {
         static: {
             directory: path.resolve(__dirname, "dist"),
         },
         port: 8080,
+    },
+    plugins: [
+        new HtmlWebpackPlugin({
+            template: "./src/index.html",
+        }),
+    ],
+    module: {
+        rules: [
+            {
+                test: /\.css$/i,
+                use: ["style-loader", "css-loader"],
+            },
+            {
+                test: /\.(png|jpe?g|gif|webp|avif)$/i,
+                type: 'asset/resource',
+            }
+        ],
     },
 };

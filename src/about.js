@@ -4,6 +4,7 @@ export function About() {
 
     // --- About Section ---
     const aboutSection = document.createElement("div");
+    aboutSection.id = "about-section";
     aboutSection.innerHTML = `
         <h1>About Us</h1>
         <p>
@@ -25,6 +26,7 @@ export function About() {
 
     // --- Contact Section ---
     const contact = document.createElement("div");
+    contact.id = "contact-section";
     contact.innerHTML = `
         <h2>Contact Us</h2>
         <p>We’d love to hear from you — whether it’s feedback, reservations, or catering inquiries!</p>
